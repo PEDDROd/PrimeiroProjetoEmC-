@@ -1,0 +1,14 @@
+C:\Users\pedro\OneDrive\Área de Trabalho\MeuPrimeiroProjeto\bin\Debug\net9.0\MeuPrimeiroProjeto.exe
+C:\Users\pedro\OneDrive\Área de Trabalho\MeuPrimeiroProjeto\bin\Debug\net9.0\MeuPrimeiroProjeto.deps.json
+C:\Users\pedro\OneDrive\Área de Trabalho\MeuPrimeiroProjeto\bin\Debug\net9.0\MeuPrimeiroProjeto.runtimeconfig.json
+C:\Users\pedro\OneDrive\Área de Trabalho\MeuPrimeiroProjeto\bin\Debug\net9.0\MeuPrimeiroProjeto.dll
+C:\Users\pedro\OneDrive\Área de Trabalho\MeuPrimeiroProjeto\bin\Debug\net9.0\MeuPrimeiroProjeto.pdb
+C:\Users\pedro\OneDrive\Área de Trabalho\MeuPrimeiroProjeto\obj\Debug\net9.0\MeuPrimeiroProjeto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pedro\OneDrive\Área de Trabalho\MeuPrimeiroProjeto\obj\Debug\net9.0\MeuPrimeiroProjeto.AssemblyInfoInputs.cache
+C:\Users\pedro\OneDrive\Área de Trabalho\MeuPrimeiroProjeto\obj\Debug\net9.0\MeuPrimeiroProjeto.AssemblyInfo.cs
+C:\Users\pedro\OneDrive\Área de Trabalho\MeuPrimeiroProjeto\obj\Debug\net9.0\MeuPrimeiroProjeto.csproj.CoreCompileInputs.cache
+C:\Users\pedro\OneDrive\Área de Trabalho\MeuPrimeiroProjeto\obj\Debug\net9.0\MeuPrimeiroProjeto.dll
+C:\Users\pedro\OneDrive\Área de Trabalho\MeuPrimeiroProjeto\obj\Debug\net9.0\refint\MeuPrimeiroProjeto.dll
+C:\Users\pedro\OneDrive\Área de Trabalho\MeuPrimeiroProjeto\obj\Debug\net9.0\MeuPrimeiroProjeto.pdb
+C:\Users\pedro\OneDrive\Área de Trabalho\MeuPrimeiroProjeto\obj\Debug\net9.0\MeuPrimeiroProjeto.genruntimeconfig.cache
+C:\Users\pedro\OneDrive\Área de Trabalho\MeuPrimeiroProjeto\obj\Debug\net9.0\ref\MeuPrimeiroProjeto.dll
